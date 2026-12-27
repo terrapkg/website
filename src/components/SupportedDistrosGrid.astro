@@ -66,18 +66,24 @@ const { title, description } = Astro.props;
     </div>
 
     <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {distros.map((distro) => (
-            <a
-                href={distro.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="rounded-xl border bg-card/80 p-6 shadow-sm transition hover:bg-card"
-            >
-                <article class="flex items-center gap-3 w-full">
-                    <img src={distro.icon} alt={distro.name} class="h-8 w-8" />
-                    <h3 class="text-lg font-semibold">{distro.name}</h3>
-                </article>
-            </a>
-        ))}
+        {
+            distros.map((distro) => (
+                <a
+                    href={distro.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="rounded-xl border bg-card/80 p-6 shadow-sm transition hover:bg-card"
+                >
+                    <article class="flex items-center gap-3 w-full">
+                        <img
+                            src={distro.icon}
+                            alt={distro.name}
+                            class="h-8 w-8"
+                        />
+                        <h3 class="text-lg font-semibold">{distro.name}</h3>
+                    </article>
+                </a>
+            ))
+        }
     </div>
 </section>
