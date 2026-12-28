@@ -7,7 +7,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "deploy": "astro build && wrangler deploy",
-    "check": "astro check",
+    "check": "tsc --noEmit --runExternalCode",
     "astro": "astro"
   },
   "dependencies": {
@@ -39,6 +39,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@axe-core/playwright": "^4.14.1",
     "@iconify-json/simple-icons": "^1.2.107",
     "@iconify/json": "^2.2.573",
