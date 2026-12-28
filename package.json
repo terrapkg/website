@@ -40,8 +40,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@axe-core/playwright": "^4.14.1",
-    "@iconify-json/simple-icons": "^1.2.108",
-    "@iconify/json": "^2.2.574",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify/json": "^2.2.573",
     "@playwright/test": "^1.66.1",
     "@types/canvas-confetti": "^1.9.0",
     "@types/node": "^26.6.12",
